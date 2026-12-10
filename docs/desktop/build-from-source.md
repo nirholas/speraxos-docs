@@ -1,5 +1,7 @@
 # Build the desktop app from source
 
+> `nirholas/sperax` is a private repository as of 2026-12-10, so the clone below and the upstream link work only for accounts with access.
+
 Requirements: Node.js 22+, pnpm 10+, Xcode Command Line Tools on macOS. The web export needs a large heap (16 GB RAM recommended).
 
 ```bash

@@ -16,4 +16,4 @@ Guidelines:
 - List what must not change; agents otherwise widen scope.
 - Keep one task per prompt.
 
-The upstream format is [PROMPT-SPEC.md](https://github.com/nirholas/sperax/blob/main/docs/PROMPT-SPEC.md); examples live in [docs/prompts](https://github.com/nirholas/sperax/tree/main/docs/prompts).
+The upstream files are in `nirholas/sperax`, which is private as of 2026-12-10 (the links 404 without access). The upstream format is [PROMPT-SPEC.md](https://github.com/nirholas/sperax/blob/main/docs/PROMPT-SPEC.md); examples live in [docs/prompts](https://github.com/nirholas/sperax/tree/main/docs/prompts).
