@@ -1,0 +1,44 @@
+# SperaxOS Docs
+
+> Markdown guides and runnable snippets for SperaxOS (https://chat.sperax.io), an AI agent workspace for on-chain DeFi: installing and building the desktop app, and how an agent discovers and calls it through MCP, x402, the A2A agent card, OpenAPI and llms.txt.
+
+speraxos-docs is Apache-2.0. It holds no application code, has no build step and is not a website: the product at https://chat.sperax.io serves its own discovery files, including its own llms.txt (https://chat.sperax.io/llms.txt). The application source lives in nirholas/sperax, which is private as of 2026-12-10. Desktop installers are not published yet; the latest release is the Android build.
+
+## Use it
+
+- Check a deployment's discovery files: `bash snippets/check-discovery.sh https://chat.sperax.io` (status and content type of 13 paths)
+- List the scoped MCP server URLs: `node snippets/list-mcp-endpoints.mjs` (Node 18+)
+- List the paid x402 resources: `node snippets/list-x402-resources.mjs` (Node 18+)
+- Claude Code plugin: `/plugin marketplace add nirholas/speraxos-docs`, then `/plugin install speraxos@speraxos-docs` (adds the `sperax-discovery` skill; it never pays)
+
+## Docs
+
+- [README](https://github.com/nirholas/speraxos-docs/blob/HEAD/README.md): overview, status and FAQ
+- [Contents](https://github.com/nirholas/speraxos-docs/blob/HEAD/README.md#contents)
+- [Status of downloads](https://github.com/nirholas/speraxos-docs/blob/HEAD/README.md#status-of-downloads)
+- [Source availability](https://github.com/nirholas/speraxos-docs/blob/HEAD/README.md#source-availability)
+- [FAQ](https://github.com/nirholas/speraxos-docs/blob/HEAD/README.md#faq)
+- [Documentation index](https://github.com/nirholas/speraxos-docs/blob/HEAD/docs/README.md)
+- [Install the desktop app](https://github.com/nirholas/speraxos-docs/blob/HEAD/docs/desktop/install.md)
+- [Build the desktop app from source](https://github.com/nirholas/speraxos-docs/blob/HEAD/docs/desktop/build-from-source.md)
+- [Android](https://github.com/nirholas/speraxos-docs/blob/HEAD/docs/desktop/android.md)
+- [Troubleshooting](https://github.com/nirholas/speraxos-docs/blob/HEAD/docs/desktop/troubleshooting.md)
+- [Agent discovery](https://github.com/nirholas/speraxos-docs/blob/HEAD/docs/discovery/README.md): overview of the discovery surface
+- [x402](https://github.com/nirholas/speraxos-docs/blob/HEAD/docs/discovery/x402.md)
+- [A2A agent card](https://github.com/nirholas/speraxos-docs/blob/HEAD/docs/discovery/agent-card.md)
+- [MCP](https://github.com/nirholas/speraxos-docs/blob/HEAD/docs/discovery/mcp.md)
+- [llms.txt](https://github.com/nirholas/speraxos-docs/blob/HEAD/docs/discovery/llms-txt.md)
+- [security.txt](https://github.com/nirholas/speraxos-docs/blob/HEAD/docs/discovery/security-txt.md)
+- [Writing task prompts](https://github.com/nirholas/speraxos-docs/blob/HEAD/docs/prompts/task-prompts.md)
+- [Call SperaxOS from an agent](https://github.com/nirholas/speraxos-docs/blob/HEAD/docs/tutorials/call-from-an-agent.md)
+- [Verify a deployment's discovery surface](https://github.com/nirholas/speraxos-docs/blob/HEAD/docs/tutorials/verify-discovery.md)
+- [Snippets](https://github.com/nirholas/speraxos-docs/blob/HEAD/snippets/README.md)
+- [sperax-discovery skill](https://github.com/nirholas/speraxos-docs/blob/HEAD/plugins/speraxos/skills/sperax-discovery/SKILL.md)
+- [AGENTS.md](https://github.com/nirholas/speraxos-docs/blob/HEAD/AGENTS.md): guidance for coding agents
+
+## Project
+
+- [Source](https://github.com/nirholas/speraxos-docs)
+- [Issues](https://github.com/nirholas/speraxos-docs/issues)
+- [Homepage](https://chat.sperax.io): the SperaxOS web app
+- [All repositories by nirholas](https://github.com/nirholas/nirholas#readme)
